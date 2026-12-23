@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Arseniy
 
-## 🚀 Frontend Developer · 
+## 🚀 Frontend Developer  
 
 I build modern web apps with React and TypeScript, focusing on clean architecture, maintainable code, and smooth user experience.
 
@@ -46,7 +46,6 @@ I build modern web apps with React and TypeScript, focusing on clean architectur
 
 </div>
 
-- 🎓 4th-year Software Engineering student at BSUIR (FCSaN)
 - 💻 Frontend-focused, but I build my own backends too — I like understanding the full system my UI talks to, not just the surface
 - 🏗️ Care about clean architecture and typed, maintainable code over quick hacks
 - 📚 Currently leveling up: advanced TypeScript, testing (Vitest/RTL), and design patterns
